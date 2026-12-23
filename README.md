@@ -10,10 +10,10 @@ I build web backends with Laravel, and I turn raw data into reports and dashboar
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Eman-Hjazi/e-commerce"><img src="assets/e-commerce.png" alt="Admin dashboard showing revenue, orders and a low stock alert" width="100%"></a>
-      <h3><a href="https://github.com/Eman-Hjazi/e-commerce">E-commerce admin panel</a></h3>
-      <p>Manages products with variants, orders, customers, coupons and staff permissions for an online store.</p>
-      <p><sub>Laravel 12, Filament 4, Livewire, MySQL</sub></p>
+      <a href="https://github.com/Eman-Hjazi/wasla-app"><img src="assets/wasla.png" alt="Wasla client dashboard with job totals and recent jobs" width="100%"></a>
+      <h3><a href="https://github.com/Eman-Hjazi/wasla-app">Wasla freelancing marketplace</a></h3>
+      <p>Team project connecting freelancers with clients. I wrote most of the Laravel backend: database design, REST API for projects, proposals and reviews, access policies and feature tests.</p>
+      <p><sub>Laravel 12, Sanctum, MySQL, with a React frontend by teammates</sub></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Eman-Hjazi/AppPulse"><img src="assets/apppulse.png" alt="AppPulse screen comparing Google Play reviews across apps" width="100%"></a>
@@ -24,10 +24,10 @@ I build web backends with Laravel, and I turn raw data into reports and dashboar
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Eman-Hjazi/laravel-order-management"><img src="assets/order-management.png" alt="Diagram of the application, domain and infrastructure layers" width="100%"></a>
-      <h3><a href="https://github.com/Eman-Hjazi/laravel-order-management">Order management with DDD</a></h3>
-      <p>A study in domain-driven design: the business rules live in their own layer, separate from Laravel and the database.</p>
-      <p><sub>Laravel 12, PHP 8.4</sub></p>
+      <a href="https://github.com/Eman-Hjazi/e-commerce"><img src="assets/e-commerce.png" alt="Admin dashboard showing revenue, orders and a low stock alert" width="100%"></a>
+      <h3><a href="https://github.com/Eman-Hjazi/e-commerce">E-commerce admin panel</a></h3>
+      <p>Manages products with variants, orders, customers, coupons and staff permissions for an online store.</p>
+      <p><sub>Laravel 12, Filament 4, Livewire, MySQL</sub></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Eman-Hjazi/food-analysis"><img src="assets/food-analysis.png" alt="Chart of weekly orders over 145 weeks" width="100%"></a>
@@ -41,7 +41,7 @@ I build web backends with Laravel, and I turn raw data into reports and dashboar
 ### More projects
 
 - **[HookPipe](https://github.com/Eman-Hjazi/HookPipe-)** receives webhooks, processes them in background workers and delivers the results, with retries when a delivery fails. TypeScript, PostgreSQL, Redis, Docker.
-- **[Wasla](https://github.com/Eman-Hjazi/wasla-app)** is a freelancing marketplace built by a team. I worked on the backend: architecture, database design and REST API. Laravel, MySQL.
+- **[Order management with DDD](https://github.com/Eman-Hjazi/laravel-order-management)** is a study in domain-driven design that keeps the business rules in their own layer, separate from Laravel and the database. Laravel 12, PHP 8.4.
 - **[Customer churn app](https://github.com/Eman-Hjazi/wac-customer-churn-app)** predicts which telecom customers are likely to leave and suggests how to keep them. Python, scikit-learn, Streamlit.
 
 ## Tools I use

@@ -1,52 +1,54 @@
-<h1 align="center">Hi 👋, I'm Eman</h1>
-<h3 align="center">Software Engineer | Backend Developer (Laravel & PHP)</h3>
+<img src="assets/banner.png" alt="Eman Hjazi. Backend developer working in Laravel and data analysis." width="100%">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/eman-a-hjazi/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:emanhjazi12@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
+I build web backends with Laravel, and I turn raw data into reports and dashboards people can act on. I studied Computer Systems Engineering.
 
-### 🚀 About Me
-- 🎓 **Computer Systems Engineering** graduate with a solid foundation in software engineering principles, system architecture, and design.
-- 👩🏻‍💻 **Backend Developer** specializing in building highly scalable, production-ready environments and robust **RESTful APIs**.
-- 🏗️ Deeply passionate about modern software architecture, focusing on **Domain-Driven Design (DDD)** and **Hexagonal Architecture** to manage complex business logic.
-- ⚡ Fast learner, dedicated to writing clean, maintainable code and optimizing database performance.
+**I'm open to remote junior roles in Laravel backend development and data analysis.**<br>
+[LinkedIn](https://www.linkedin.com/in/eman-a-hjazi/) or [emanhjazi12@gmail.com](mailto:emanhjazi12@gmail.com)
 
-### 🛠️ Tech Stack & Tools
+## Selected work
 
-#### 🟢 Backend, Architecture & Databases
-<p align="left">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP">
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
-  <img src="https://img.shields.io/badge/Redis-%23DC382D.svg?style=flat-square&logo=redis&logoColor=white" alt="Redis">
-  <img src="https://img.shields.io/badge/Domain_Driven_Design_(DDD)-0052CC?style=flat-square" alt="DDD">
-  <img src="https://img.shields.io/badge/RESTful_APIs-008080?style=flat-square" alt="RESTful APIs">
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Eman-Hjazi/e-commerce"><img src="assets/e-commerce.png" alt="Admin dashboard showing revenue, orders and a low stock alert" width="100%"></a>
+      <h3><a href="https://github.com/Eman-Hjazi/e-commerce">E-commerce admin panel</a></h3>
+      <p>Manages products with variants, orders, customers, coupons and staff permissions for an online store.</p>
+      <p><sub>Laravel 12, Filament 4, Livewire, MySQL</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Eman-Hjazi/AppPulse"><img src="assets/apppulse.png" alt="AppPulse screen comparing Google Play reviews across apps" width="100%"></a>
+      <h3><a href="https://github.com/Eman-Hjazi/AppPulse">AppPulse</a></h3>
+      <p>Collects Google Play reviews, flags critical complaints and compares an app with its competitors. <a href="https://apppulse-eeappulxnmyqserz3reaqmg.streamlit.app/">Try the live demo</a>.</p>
+      <p><sub>Python, scikit-learn, Streamlit, Gemini</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Eman-Hjazi/laravel-order-management"><img src="assets/order-management.png" alt="Diagram of the application, domain and infrastructure layers" width="100%"></a>
+      <h3><a href="https://github.com/Eman-Hjazi/laravel-order-management">Order management with DDD</a></h3>
+      <p>A study in domain-driven design: the business rules live in their own layer, separate from Laravel and the database.</p>
+      <p><sub>Laravel 12, PHP 8.4</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Eman-Hjazi/food-analysis"><img src="assets/food-analysis.png" alt="Chart of weekly orders over 145 weeks" width="100%"></a>
+      <h3><a href="https://github.com/Eman-Hjazi/food-analysis">Food demand analysis</a></h3>
+      <p>Analysis of 456,548 order records from 77 centres. Promoted meals sold about 126% more than the same meals without a promotion. Report in Arabic.</p>
+      <p><sub>Python, pandas, scikit-learn</sub></p>
+    </td>
+  </tr>
+</table>
 
-#### 🐳 DevOps
-<p align="left">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/CI/CD-2088FF?style=flat-square&logo=github-actions&logoColor=white" alt="CI/CD">
-  <img src="https://img.shields.io/badge/Git-%23F05033.svg?style=flat-square&logo=git&logoColor=white" alt="Git">
-</p>
+### More projects
 
-#### 🎨Frontend Technologies
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Tailwind_CSS-%2306B6D4.svg?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
-  <img src="https://img.shields.io/badge/Bootstrap-%237952B3.svg?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap">
-</p>
+- **[HookPipe](https://github.com/Eman-Hjazi/HookPipe-)** receives webhooks, processes them in background workers and delivers the results, with retries when a delivery fails. TypeScript, PostgreSQL, Redis, Docker.
+- **[Wasla](https://github.com/Eman-Hjazi/wasla-app)** is a freelancing marketplace built by a team. I worked on the backend: architecture, database design and REST API. Laravel, MySQL.
+- **[Customer churn app](https://github.com/Eman-Hjazi/wac-customer-churn-app)** predicts which telecom customers are likely to leave and suggests how to keep them. Python, scikit-learn, Streamlit.
 
-#### 🔵 Other Languages
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=java&logoColor=white" alt="Java">
-</p>
+## Tools I use
 
-### 📁 Featured Projects
-> 👇 Check out some of my core backend repositories:
-
-* 🚀 **[Wasla Platform](https://github.com/Eman-Hjazi/wasla-app)** - A freelancing connection marketplace developed in a team environment, where I personally owned and engineered the entire backend architecture, database design, and RESTful APIs using Laravel.
+| | |
+|---|---|
+| **Backend** | PHP, Laravel, Filament, REST APIs, TypeScript, Node.js |
+| **Data** | Python, pandas, scikit-learn, Streamlit, SPSS |
+| **Databases** | MySQL, PostgreSQL, Redis |
+| **Delivery** | Git, Docker, GitHub Actions |

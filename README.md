@@ -1,8 +1,8 @@
-<img src="assets/banner.svg" alt="Eman Hjazi, Laravel backend developer and data analyst" width="100%">
+<img src="assets/banner.svg" alt="Eman Hjazi, software engineer, backend and data" width="100%">
 
-I build the part of an app you don't see: databases, APIs and the rules that keep each user's data private. I also analyze data and turn it into reports people can act on.
+I'm a software engineer. I build the part of an app you don't see: databases, APIs and the rules that keep each user's data private. I also turn data into reports people can act on, and add AI features to the apps I build.
 
-**I'm open to remote junior roles in Laravel backend development and data analysis.**<br>
+**I'm open to remote work in backend engineering and data analysis.**<br>
 [LinkedIn](https://www.linkedin.com/in/eman-a-hjazi/) or [emanhjazi12@gmail.com](mailto:emanhjazi12@gmail.com)
 
 ## Wasla, a freelancing marketplace
